@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "timesteps": 50000,
+    "seed": 0,
+    "device": "cpu",
+    "eval_protocol": {
+      "seeds": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007
+      ],
+      "max_steps": 880
+    },
+    "objective": "bounding-box minimization (NOT the albano strip-packing benchmark; utilization here is not comparable to published albano results)"
+  },
+  "baselines": {
+    "random": {
+      "reward_config": {
+        "util_weight": 1.0,
+        "util_exponent": 1.0,
+        "overlap_penalty_weight": 0.0,
+        "overlap_mode": "pairs",
+        "dist_weight": 0.0,
+        "bbox_shrink_weight": 0.0,
+        "terminal_bonus": 0.0,
+        "invalid_penalty": 0.0
+      },
+      "n_seeds": 8,
+      "packing_efficiency": 18.387893697970497,
+      "space_utilization": 18.387893697970497,
+      "bbox_area": 580528.67625,
+      "validity_rate": 1.0,
+      "placement_time": 0.21987831592559814,
+      "packing_efficiency_std": 0.5745598287975634,
+      "space_utilization_std": 0.5745598287975612,
+      "overlap_gap_max": 7.105427357601002e-15,
+      "per_seed_efficiency": [
+        17.832579258536878,
+        18.78981353250452,
+        18.56580127089137,
+        18.986924918990145,
+        17.41804205798286,
+        17.965895498500632,
+        19.200244676184685,
+        18.34384837017288
+      ],
+      "initial_bbox_area": 581977.7696875,
+      "compaction_ratio": 0.0008382992133918838
+    },
+    "linear": {
+      "reward_config": {
+        "util_weight": 1.0,
+        "util_exponent": 1.0,
+        "overlap_penalty_weight": 0.0,
+        "overlap_mode": "pairs",
+        "dist_weight": 0.0,
+        "bbox_shrink_weight": 0.0,
+        "terminal_bonus": 0.0,
+        "invalid_penalty": 0.0
+      },
+      "n_seeds": 8,
+      "packing_efficiency": 18.37363564149536,
+      "space_utilization": 18.373635641495355,
+      "bbox_area": 581977.7696875,
+      "validity_rate": 1.0,
+      "placement_time": 0.24098271131515503,
+      "packing_efficiency_std": 0.9517687640429567,
+      "space_utilization_std": 0.9517687640429573,
+      "overlap_gap_max": 3.552713678800501e-15,
+      "per_seed_efficiency": [
+        17.461882863607673,
+        18.573432416522113,
+        19.700468424791204,
+        19.478355796928,
+        16.836010784447367,
+        17.917538248804572,
+        17.884232365903724,
+        19.13716423095821
+      ],
+      "initial_bbox_area": 581977.7696875,
+      "compaction_ratio": 0.0
+    },
+    "cubed": {
+      "reward_config": {
+        "util_weight": 1.0,
+        "util_exponent": 3.0,
+        "overlap_penalty_weight": 0.0,
+        "overlap_mode": "pairs",
+        "dist_weight": 0.0,
+        "bbox_shrink_weight": 0.0,
+        "terminal_bonus": 0.0,
+        "invalid_penalty": 0.0
+      },
+      "n_seeds": 8,
+      "packing_efficiency": 23.35964602579223,
+      "space_utilization": 23.35964602579223,
+      "bbox_area": 457353.61875,
+      "validity_rate": 1.0,
+      "placement_time": 0.4511895179748535,
+      "packing_efficiency_std": 0.9859577227223643,
+      "space_utilization_std": 0.9859577227223634,
+      "overlap_gap_max": 7.105427357601002e-15,
+      "per_seed_efficiency": [
+        22.425032659637946,
+        24.477130577488072,
+        23.871026861685905,
+        24.355862776971758,
+        21.582679631417363,
+        23.16460435827147,
+        22.737072365840096,
+        24.263758975025215
+      ],
+      "initial_bbox_area": 581977.7696875,
+      "compaction_ratio": 0.2135809103669428
+    }
+  }
+}

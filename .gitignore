@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Experiment artifacts (created by the autonomous loop)
+models/
+logs/
+wandb/
+checkpoints/
+runs/
+*.zip
+tb/
+*.tfevents.*

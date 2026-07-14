@@ -7,3 +7,5 @@ matplotlib
 shapely
 rectpack
 stable-baselines3
+wandb
+tensorboard

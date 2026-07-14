@@ -1,0 +1,36 @@
+{
+  "device": "cpu",
+  "seed": 0,
+  "curve": [
+    {
+      "timesteps": 25000,
+      "packing_efficiency": 22.439505138742,
+      "packing_efficiency_std": 1.587853682010892,
+      "space_utilization": 23.35964602579223,
+      "overlap_gap_max": 2.1097522396045214,
+      "validity_rate": 0.0,
+      "compaction_ratio": 0.2135809103669428,
+      "train_s": 90.5
+    },
+    {
+      "timesteps": 50000,
+      "packing_efficiency": 22.439505138742,
+      "packing_efficiency_std": 1.587853682010892,
+      "space_utilization": 23.35964602579223,
+      "overlap_gap_max": 2.1097522396045214,
+      "validity_rate": 0.0,
+      "compaction_ratio": 0.2135809103669428,
+      "train_s": 179.7
+    },
+    {
+      "timesteps": 100000,
+      "packing_efficiency": 22.439505138742,
+      "packing_efficiency_std": 1.587853682010892,
+      "space_utilization": 23.35964602579223,
+      "overlap_gap_max": 2.1097522396045214,
+      "validity_rate": 0.0,
+      "compaction_ratio": 0.2135809103669428,
+      "train_s": 390.0
+    }
+  ]
+}

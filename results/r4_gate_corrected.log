@@ -1,0 +1,21 @@
+device=cpu low=25000 high=100000 n_seeds=24 (enriched overlap env, legality-aware metric)
+[eval] random policy ...
+  random legal_eff=0.00 (raw 17.08, valid 0.00)
+[train] low=25000 (saving checkpoints) ...
+  low legal_eff=9.71 (raw 18.09, valid 0.54) (10s, saved results/r4_models/low/model.zip)
+[train] high=100000 (saving checkpoints) ...
+  high legal_eff=14.40 (raw 18.18, valid 0.79) (27s, saved results/r4_models/high/model.zip)
+
+=========== R4 LEARNABILITY GATE (CORRECTED) ===========
+metric = legality-aware legal_efficiency (invalid episode -> 0.0)
+  random: legal_eff  0.00  raw_eff 17.08  valid 0/24
+  low   : legal_eff  9.71  raw_eff 18.09  valid 13/24
+  high  : legal_eff 14.40  raw_eff 18.18  valid 19/24
+C1 positive learning curve : PASS  (legal_eff high 14.40 vs low 9.71, Δ=+4.69, p=0.0300)
+C2 state-dependence (no collapse): PASS  (distinct_actions=5 (need ≥2), divergence_from_untrained=0.54 (need ≥0.1); distinct_pieces=2, distinct_prims=3)
+C3 beats random floor      : PASS  (legal_eff high 14.40 vs random 0.00, Δ=+14.40, p=0.0000)
+validity Fisher: random→high p=0.0000, low→high p=0.0623
+union/bbox: random U=99172 B=582896 | low U=105949 B=586919 | high U=105933 B=584195
+fragility n=8: C1=FAIL (Δ=+4.37) C3=PASS (Δ=+10.81)
+========================================================
+Wrote results/r4_gate_corrected.json

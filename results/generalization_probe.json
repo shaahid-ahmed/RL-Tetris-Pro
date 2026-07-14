@@ -1,0 +1,586 @@
+{
+  "Q1": {
+    "rows": [
+      {
+        "seed": 1000,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            805
+          ],
+          [
+            12,
+            75
+          ]
+        ],
+        "distinct_moved": [
+          2,
+          12
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1001,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            273
+          ],
+          [
+            16,
+            237
+          ],
+          [
+            4,
+            237
+          ]
+        ],
+        "distinct_moved": [
+          1,
+          2,
+          4,
+          16
+        ],
+        "fin_valid": false,
+        "n_fin_pairs": 5
+      },
+      {
+        "seed": 1002,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            504
+          ],
+          [
+            23,
+            207
+          ],
+          [
+            1,
+            169
+          ]
+        ],
+        "distinct_moved": [
+          1,
+          2,
+          23
+        ],
+        "fin_valid": false,
+        "n_fin_pairs": 4
+      },
+      {
+        "seed": 1003,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1004,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1005,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1006,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1007,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": false,
+        "n_fin_pairs": 1
+      },
+      {
+        "seed": 1008,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1009,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1010,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1011,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 12,
+        "top_moves": [
+          [
+            12,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          12
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1012,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1013,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1014,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1015,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1016,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            689
+          ],
+          [
+            23,
+            191
+          ]
+        ],
+        "distinct_moved": [
+          2,
+          23
+        ],
+        "fin_valid": false,
+        "n_fin_pairs": 2
+      },
+      {
+        "seed": 1017,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            449
+          ],
+          [
+            12,
+            431
+          ]
+        ],
+        "distinct_moved": [
+          2,
+          12
+        ],
+        "fin_valid": false,
+        "n_fin_pairs": 1
+      },
+      {
+        "seed": 1018,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1019,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1020,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            604
+          ],
+          [
+            23,
+            270
+          ],
+          [
+            13,
+            3
+          ]
+        ],
+        "distinct_moved": [
+          2,
+          13,
+          16,
+          23
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1021,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1022,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      },
+      {
+        "seed": 1023,
+        "init_valid": true,
+        "n_init_pairs": 0,
+        "init_involved": [],
+        "dominant_moved": 2,
+        "top_moves": [
+          [
+            2,
+            880
+          ]
+        ],
+        "distinct_moved": [
+          2
+        ],
+        "fin_valid": true,
+        "n_fin_pairs": 0
+      }
+    ],
+    "initial_valid": 24,
+    "final_valid": 19,
+    "seeds_piece2_in_initial_overlap": 0,
+    "dominant2_but_2_not_involved": 0,
+    "initial_overlap_involvement": []
+  },
+  "Q2": {
+    "albano_reference": {
+      "name": "albano (reference)",
+      "n": 24,
+      "initial_valid": 24,
+      "random_final_valid": 0,
+      "high_final_valid": 19,
+      "skill_gap": 19,
+      "high_top_moves": [
+        [
+          2,
+          18284
+        ],
+        [
+          12,
+          1386
+        ],
+        [
+          23,
+          668
+        ],
+        [
+          1,
+          302
+        ],
+        [
+          16,
+          240
+        ]
+      ]
+    },
+    "permuted": {
+      "name": "permuted albano (index memorization test)",
+      "n": 24,
+      "initial_valid": 24,
+      "random_final_valid": 0,
+      "high_final_valid": 17,
+      "skill_gap": 17,
+      "high_top_moves": [
+        [
+          2,
+          16137
+        ],
+        [
+          23,
+          2112
+        ],
+        [
+          16,
+          1104
+        ],
+        [
+          11,
+          880
+        ],
+        [
+          1,
+          830
+        ]
+      ]
+    },
+    "jittered": {
+      "name": "jittered albano (new geometry test)",
+      "n": 24,
+      "initial_valid": 24,
+      "random_final_valid": 0,
+      "high_final_valid": 17,
+      "skill_gap": 17,
+      "high_top_moves": [
+        [
+          2,
+          15660
+        ],
+        [
+          16,
+          1795
+        ],
+        [
+          23,
+          1651
+        ],
+        [
+          12,
+          1621
+        ],
+        [
+          1,
+          212
+        ]
+      ]
+    }
+  },
+  "permutation_detail": {
+    "old2_new_pos": 20,
+    "index2_now_shape": 18
+  }
+}

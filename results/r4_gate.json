@@ -1,0 +1,48 @@
+{
+  "device": "cpu",
+  "seed": 0,
+  "budgets": {
+    "low": 25000,
+    "high": 100000
+  },
+  "efficiency": {
+    "random": [
+      17.600501111200614,
+      0.9394344961096489
+    ],
+    "low": [
+      17.846524303817848,
+      0.7767570501652248
+    ],
+    "high": [
+      17.61843673102523,
+      0.6485519843315587
+    ]
+  },
+  "C1_learning_curve": {
+    "pass": false,
+    "delta": -0.22808757279261727,
+    "p_value": 0.7196224724196651,
+    "rationale": "\u0394eff=-0.228 (need \u22650.5; effect_ok=False); Welch one-sided p=0.7196 (\u03b1=0.05; significant=False) \u2192 reject; validity 0.62 vs 0.38"
+  },
+  "C2_no_collapse": {
+    "pass": false,
+    "primitive_counts": {
+      "8": 880
+    },
+    "distinct_pieces": 2,
+    "distinct_primitives_used": 1,
+    "top_primitive_fraction": 1.0,
+    "normalized_entropy": -0.0,
+    "thresholds": {
+      "min_distinct": 3,
+      "min_norm_entropy": 0.3
+    }
+  },
+  "C3_beats_random": {
+    "pass": false,
+    "delta": 0.01793561982461611,
+    "p_value": 0.48375118439770226,
+    "rationale": "\u0394eff=+0.018 (need \u22650.5; effect_ok=False); Welch one-sided p=0.4838 (\u03b1=0.05; significant=False) \u2192 reject; validity 0.62 vs 0.00"
+  }
+}
