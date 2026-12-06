@@ -1,0 +1,289 @@
+{
+  "nfp_correctness_gate": {
+    "all_pass": true,
+    "per_shape": [
+      {
+        "shape_id": 0,
+        "piece_id": "piece0",
+        "pass": true,
+        "n_triangles": 12,
+        "poly_area": 5748390.0,
+        "triangle_area_sum": 5748390.0,
+        "area_abs_err": 0.0,
+        "symmetric_difference_area": 0.0,
+        "tol": 5.74839,
+        "area_ok": true,
+        "union_ok": true
+      },
+      {
+        "shape_id": 1,
+        "piece_id": "piece1",
+        "pass": true,
+        "n_triangles": 2,
+        "poly_area": 791874.0,
+        "triangle_area_sum": 791874.0,
+        "area_abs_err": 0.0,
+        "symmetric_difference_area": 0.0,
+        "tol": 0.791874,
+        "area_ok": true,
+        "union_ok": true
+      },
+      {
+        "shape_id": 2,
+        "piece_id": "piece2",
+        "pass": true,
+        "n_triangles": 4,
+        "poly_area": 3044827.0,
+        "triangle_area_sum": 3044827.0,
+        "area_abs_err": 0.0,
+        "symmetric_difference_area": 0.0,
+        "tol": 3.0448269999999997,
+        "area_ok": true,
+        "union_ok": true
+      },
+      {
+        "shape_id": 3,
+        "piece_id": "piece3",
+        "pass": true,
+        "n_triangles": 4,
+        "poly_area": 270126.0,
+        "triangle_area_sum": 270126.0,
+        "area_abs_err": 0.0,
+        "symmetric_difference_area": 0.0,
+        "tol": 0.270126,
+        "area_ok": true,
+        "union_ok": true
+      },
+      {
+        "shape_id": 4,
+        "piece_id": "piece4",
+        "pass": true,
+        "n_triangles": 6,
+        "poly_area": 442600.0,
+        "triangle_area_sum": 442600.0,
+        "area_abs_err": 0.0,
+        "symmetric_difference_area": 0.0,
+        "tol": 0.4426,
+        "area_ok": true,
+        "union_ok": true
+      },
+      {
+        "shape_id": 5,
+        "piece_id": "piece5",
+        "pass": true,
+        "n_triangles": 2,
+        "poly_area": 616824.0,
+        "triangle_area_sum": 616824.0,
+        "area_abs_err": 0.0,
+        "symmetric_difference_area": 0.0,
+        "tol": 0.6168239999999999,
+        "area_ok": true,
+        "union_ok": true
+      },
+      {
+        "shape_id": 6,
+        "piece_id": "piece6",
+        "pass": true,
+        "n_triangles": 6,
+        "poly_area": 3224074.5,
+        "triangle_area_sum": 3224074.5,
+        "area_abs_err": 0.0,
+        "symmetric_difference_area": 0.0,
+        "tol": 3.2240745,
+        "area_ok": true,
+        "union_ok": true
+      },
+      {
+        "shape_id": 7,
+        "piece_id": "piece7",
+        "pass": true,
+        "n_triangles": 6,
+        "poly_area": 2815300.0,
+        "triangle_area_sum": 2815300.0,
+        "area_abs_err": 0.0,
+        "symmetric_difference_area": 0.0,
+        "tol": 2.8152999999999997,
+        "area_ok": true,
+        "union_ok": true
+      }
+    ]
+  },
+  "solve_seconds": 0.07822895050048828,
+  "deterministic": true,
+  "failures": [],
+  "strip_height": 4900.0,
+  "board_length_bound": 29000.0,
+  "metrics": {
+    "n_placed": 24,
+    "total_piece_area": 42656785.0,
+    "union_area": 42656784.99999999,
+    "overlap_area": 7.450580596923828e-09,
+    "valid": true,
+    "bbox": [
+      0.0,
+      0.0,
+      11818.57715072134,
+      4900.0
+    ],
+    "bbox_area": 57911028.03853457,
+    "used_length": 11818.57715072134,
+    "strip_height": 4900.0,
+    "union_over_bbox_pct": 73.65917415870385,
+    "U_canonical_pct": 73.65917415870385,
+    "U_strip_pct": 73.65917415870385
+  },
+  "identity_check_union_eq_canonical": {
+    "union_over_bbox_pct": 73.65917415870385,
+    "U_canonical_pct": 73.65917415870385,
+    "abs_diff": 0.0
+  },
+  "comparison_union_over_bbox": {
+    "random": {
+      "valid": "0/24",
+      "union_over_bbox": 17.08,
+      "src": "r4_gate_corrected.json"
+    },
+    "RL_100k": {
+      "valid": "19/24",
+      "union_over_bbox": 18.18,
+      "src": "r4_gate_corrected.json"
+    },
+    "do_nothing": {
+      "valid": "24/24",
+      "union_over_bbox": 18.87,
+      "src": "do_nothing_baseline.json"
+    },
+    "classical_nfp_blf": {
+      "valid": "24/24",
+      "union_over_bbox": 73.65917415870385,
+      "U_canonical": 73.65917415870385
+    }
+  },
+  "placements": [
+    [
+      "piece0#0",
+      0.0,
+      0.0
+    ],
+    [
+      "piece0#1",
+      0.0,
+      2260.0
+    ],
+    [
+      "piece6#0",
+      2913.721818,
+      1482.605263
+    ],
+    [
+      "piece6#1",
+      2950.323279,
+      3534.0
+    ],
+    [
+      "piece2#0",
+      4809.223372,
+      0.0
+    ],
+    [
+      "piece2#1",
+      5548.61302,
+      2456.189056
+    ],
+    [
+      "piece2#2",
+      6930.577151,
+      931.95271
+    ],
+    [
+      "piece2#3",
+      7731.61302,
+      2513.259237
+    ],
+    [
+      "piece7#0",
+      8816.909391,
+      0.0
+    ],
+    [
+      "piece7#1",
+      9113.577151,
+      1152.0
+    ],
+    [
+      "piece1#0",
+      5592.964188,
+      4639.0
+    ],
+    [
+      "piece1#1",
+      5613.871415,
+      4116.189056
+    ],
+    [
+      "piece5#0",
+      2947.767273,
+      0.0
+    ],
+    [
+      "piece5#1",
+      2954.409774,
+      800.5
+    ],
+    [
+      "piece5#2",
+      3000.0,
+      2848.605263
+    ],
+    [
+      "piece5#3",
+      3936.0,
+      2848.605263
+    ],
+    [
+      "piece4#0",
+      0.0,
+      4466.523107
+    ],
+    [
+      "piece4#1",
+      6709.140295,
+      0.0
+    ],
+    [
+      "piece4#2",
+      6912.308845,
+      355.914541
+    ],
+    [
+      "piece4#3",
+      8555.81991,
+      4377.189056
+    ],
+    [
+      "piece3#0",
+      8647.871415,
+      4097.541862
+    ],
+    [
+      "piece3#1",
+      8837.780665,
+      2252.776681
+    ],
+    [
+      "piece3#2",
+      9599.324723,
+      2552.625604
+    ],
+    [
+      "piece3#3",
+      9639.507862,
+      3833.018368
+    ]
+  ],
+  "notes": {
+    "best_known_albano_utilization": "[unverified] literature suggests high-80s%; confirm via ESICUP",
+    "rotation": "fixed 0deg (Decision 4); 0/180 is the first follow-up [cost unverified]",
+    "U_strip_convention": "total piece area / (strip_height * used_length); strip_height fixed at board height 4900"
+  }
+}

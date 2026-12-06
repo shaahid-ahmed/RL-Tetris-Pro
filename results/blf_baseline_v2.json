@@ -1,0 +1,535 @@
+{
+  "version": "v2 (0/180 orientation choice)",
+  "nfp_correctness_gate": {
+    "all_pass": true,
+    "per_shape": [
+      {
+        "shape_id": 0,
+        "piece_id": "piece0",
+        "symmetric_180": false,
+        "deg0": {
+          "pass": true,
+          "n_triangles": 12,
+          "poly_area": 5748390.0,
+          "triangle_area_sum": 5748390.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 5.74839,
+          "area_ok": true,
+          "union_ok": true
+        },
+        "deg180": {
+          "pass": true,
+          "n_triangles": 12,
+          "poly_area": 5748390.0,
+          "triangle_area_sum": 5748390.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 5.74839,
+          "area_ok": true,
+          "union_ok": true
+        }
+      },
+      {
+        "shape_id": 1,
+        "piece_id": "piece1",
+        "symmetric_180": true,
+        "deg0": {
+          "pass": true,
+          "n_triangles": 2,
+          "poly_area": 791874.0,
+          "triangle_area_sum": 791874.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 0.791874,
+          "area_ok": true,
+          "union_ok": true
+        },
+        "deg180": {
+          "pass": true,
+          "n_triangles": 2,
+          "poly_area": 791874.0,
+          "triangle_area_sum": 791874.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 0.791874,
+          "area_ok": true,
+          "union_ok": true
+        }
+      },
+      {
+        "shape_id": 2,
+        "piece_id": "piece2",
+        "symmetric_180": false,
+        "deg0": {
+          "pass": true,
+          "n_triangles": 4,
+          "poly_area": 3044827.0,
+          "triangle_area_sum": 3044827.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 3.0448269999999997,
+          "area_ok": true,
+          "union_ok": true
+        },
+        "deg180": {
+          "pass": true,
+          "n_triangles": 4,
+          "poly_area": 3044827.0,
+          "triangle_area_sum": 3044827.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 3.0448269999999997,
+          "area_ok": true,
+          "union_ok": true
+        }
+      },
+      {
+        "shape_id": 3,
+        "piece_id": "piece3",
+        "symmetric_180": false,
+        "deg0": {
+          "pass": true,
+          "n_triangles": 4,
+          "poly_area": 270126.0,
+          "triangle_area_sum": 270126.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 0.270126,
+          "area_ok": true,
+          "union_ok": true
+        },
+        "deg180": {
+          "pass": true,
+          "n_triangles": 4,
+          "poly_area": 270126.0,
+          "triangle_area_sum": 270126.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 0.270126,
+          "area_ok": true,
+          "union_ok": true
+        }
+      },
+      {
+        "shape_id": 4,
+        "piece_id": "piece4",
+        "symmetric_180": false,
+        "deg0": {
+          "pass": true,
+          "n_triangles": 6,
+          "poly_area": 442600.0,
+          "triangle_area_sum": 442600.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 0.4426,
+          "area_ok": true,
+          "union_ok": true
+        },
+        "deg180": {
+          "pass": true,
+          "n_triangles": 6,
+          "poly_area": 442600.0,
+          "triangle_area_sum": 442600.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 0.4426,
+          "area_ok": true,
+          "union_ok": true
+        }
+      },
+      {
+        "shape_id": 5,
+        "piece_id": "piece5",
+        "symmetric_180": true,
+        "deg0": {
+          "pass": true,
+          "n_triangles": 2,
+          "poly_area": 616824.0,
+          "triangle_area_sum": 616824.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 0.6168239999999999,
+          "area_ok": true,
+          "union_ok": true
+        },
+        "deg180": {
+          "pass": true,
+          "n_triangles": 2,
+          "poly_area": 616824.0,
+          "triangle_area_sum": 616824.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 0.6168239999999999,
+          "area_ok": true,
+          "union_ok": true
+        }
+      },
+      {
+        "shape_id": 6,
+        "piece_id": "piece6",
+        "symmetric_180": false,
+        "deg0": {
+          "pass": true,
+          "n_triangles": 6,
+          "poly_area": 3224074.5,
+          "triangle_area_sum": 3224074.5,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 3.2240745,
+          "area_ok": true,
+          "union_ok": true
+        },
+        "deg180": {
+          "pass": true,
+          "n_triangles": 6,
+          "poly_area": 3224074.5,
+          "triangle_area_sum": 3224074.5,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 3.2240745,
+          "area_ok": true,
+          "union_ok": true
+        }
+      },
+      {
+        "shape_id": 7,
+        "piece_id": "piece7",
+        "symmetric_180": false,
+        "deg0": {
+          "pass": true,
+          "n_triangles": 6,
+          "poly_area": 2815300.0,
+          "triangle_area_sum": 2815300.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 2.8152999999999997,
+          "area_ok": true,
+          "union_ok": true
+        },
+        "deg180": {
+          "pass": true,
+          "n_triangles": 6,
+          "poly_area": 2815300.0,
+          "triangle_area_sum": 2815300.0,
+          "area_abs_err": 0.0,
+          "symmetric_difference_area": 0.0,
+          "tol": 2.8152999999999997,
+          "area_ok": true,
+          "union_ok": true
+        }
+      }
+    ],
+    "symmetric_shapes": [
+      "piece1",
+      "piece5"
+    ]
+  },
+  "solve_seconds": 0.19795894622802734,
+  "deterministic": true,
+  "failures": [],
+  "strip_height": 4900.0,
+  "board_length_bound": 29000.0,
+  "metrics": {
+    "n_placed": 24,
+    "total_piece_area": 42656785.0,
+    "union_area": 42656785.00000001,
+    "overlap_area": -7.450580596923828e-09,
+    "valid": true,
+    "bbox": [
+      0.0,
+      0.0,
+      11409.484376876007,
+      4900.0
+    ],
+    "bbox_area": 55906473.44669244,
+    "used_length": 11409.484376876007,
+    "strip_height": 4900.0,
+    "union_over_bbox_pct": 76.30026072145978,
+    "U_canonical_pct": 76.30026072145975,
+    "U_strip_pct": 76.30026072145975
+  },
+  "orientation_usage": {
+    "deg0": 9,
+    "deg180": 15,
+    "total": 24
+  },
+  "orientation_per_piece": [
+    [
+      "piece0#0",
+      0
+    ],
+    [
+      "piece0#1",
+      180
+    ],
+    [
+      "piece6#0",
+      180
+    ],
+    [
+      "piece6#1",
+      0
+    ],
+    [
+      "piece2#0",
+      180
+    ],
+    [
+      "piece2#1",
+      180
+    ],
+    [
+      "piece2#2",
+      180
+    ],
+    [
+      "piece2#3",
+      180
+    ],
+    [
+      "piece7#0",
+      180
+    ],
+    [
+      "piece7#1",
+      180
+    ],
+    [
+      "piece1#0",
+      0
+    ],
+    [
+      "piece1#1",
+      0
+    ],
+    [
+      "piece5#0",
+      0
+    ],
+    [
+      "piece5#1",
+      0
+    ],
+    [
+      "piece5#2",
+      0
+    ],
+    [
+      "piece5#3",
+      0
+    ],
+    [
+      "piece4#0",
+      180
+    ],
+    [
+      "piece4#1",
+      180
+    ],
+    [
+      "piece4#2",
+      180
+    ],
+    [
+      "piece4#3",
+      0
+    ],
+    [
+      "piece3#0",
+      180
+    ],
+    [
+      "piece3#1",
+      180
+    ],
+    [
+      "piece3#2",
+      180
+    ],
+    [
+      "piece3#3",
+      180
+    ]
+  ],
+  "identity_check_union_eq_canonical": {
+    "union_over_bbox_pct": 76.30026072145978,
+    "U_canonical_pct": 76.30026072145975,
+    "abs_diff": 2.842170943040401e-14
+  },
+  "comparison_union_over_bbox": {
+    "random": {
+      "valid": "0/24",
+      "union_over_bbox": 17.08
+    },
+    "RL_100k": {
+      "valid": "19/24",
+      "union_over_bbox": 18.18
+    },
+    "do_nothing": {
+      "valid": "24/24",
+      "union_over_bbox": 18.87
+    },
+    "v1_fixed_0deg": {
+      "valid": "24/24",
+      "union_over_bbox": 73.66
+    },
+    "v2_0_or_180": {
+      "valid": "24/24",
+      "union_over_bbox": 76.30026072145978,
+      "U_canonical": 76.30026072145975
+    }
+  },
+  "gap_analysis": {
+    "v2_minus_v1_pts": 2.640260721459782,
+    "published_best_known_anchor": "87.0 [UNVERIFIED illustrative]",
+    "remaining_gap_to_anchor_pts": 10.699739278540221,
+    "illustrative_fraction_of_gap_closed": 0.19792059381257732
+  },
+  "placements": [
+    [
+      "piece0#0",
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      "piece0#1",
+      180,
+      0.0,
+      2125.120944
+    ],
+    [
+      "piece6#0",
+      180,
+      2939.582264,
+      651.192728
+    ],
+    [
+      "piece6#1",
+      0,
+      2973.975849,
+      3534.0
+    ],
+    [
+      "piece2#0",
+      180,
+      3717.542219,
+      1945.266336
+    ],
+    [
+      "piece2#1",
+      180,
+      5588.454132,
+      627.561936
+    ],
+    [
+      "piece2#2",
+      180,
+      5615.572465,
+      3221.200792
+    ],
+    [
+      "piece2#3",
+      180,
+      7486.484377,
+      1903.496392
+    ],
+    [
+      "piece7#0",
+      180,
+      7752.524522,
+      0.0
+    ],
+    [
+      "piece7#1",
+      180,
+      7798.572465,
+      3497.175984
+    ],
+    [
+      "piece1#0",
+      0,
+      2755.28,
+      0.0
+    ],
+    [
+      "piece1#1",
+      0,
+      2881.509091,
+      261.0
+    ],
+    [
+      "piece5#0",
+      0,
+      5900.542219,
+      2287.561936
+    ],
+    [
+      "piece5#1",
+      0,
+      6330.468185,
+      0.0
+    ],
+    [
+      "piece5#2",
+      0,
+      7771.454132,
+      1152.0
+    ],
+    [
+      "piece5#3",
+      0,
+      8707.454132,
+      1152.0
+    ],
+    [
+      "piece4#0",
+      180,
+      0.0,
+      4328.540944
+    ],
+    [
+      "piece4#1",
+      180,
+      9573.861089,
+      1699.102395
+    ],
+    [
+      "piece4#2",
+      180,
+      9631.94768,
+      3160.631437
+    ],
+    [
+      "piece4#3",
+      0,
+      9643.454132,
+      1152.0
+    ],
+    [
+      "piece3#0",
+      180,
+      1220.781229,
+      4595.0
+    ],
+    [
+      "piece3#1",
+      180,
+      9669.484377,
+      2039.427553
+    ],
+    [
+      "piece3#2",
+      180,
+      9669.484377,
+      2225.427553
+    ],
+    [
+      "piece3#3",
+      180,
+      9669.484377,
+      2411.427553
+    ]
+  ]
+}
